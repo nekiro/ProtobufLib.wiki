@@ -1,5 +1,7 @@
 First you need to initialize sprite appearances library:
 ```cpp
+#include "spriteappearances.h"
+
 SpriteAppearances library = SpriteAppearances();
 try {
     library.loadSpriteSheets("1285", false);
