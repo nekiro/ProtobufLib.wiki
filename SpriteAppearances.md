@@ -1,7 +1,3 @@
-## List of methods and features.
-
-### SpriteAppearances class
-
 First you need to initialize sprite appearances library:
 ```cpp
 SpriteAppearances library = SpriteAppearances();
