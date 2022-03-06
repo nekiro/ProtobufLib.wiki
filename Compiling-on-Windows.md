@@ -28,7 +28,7 @@ Choose one set of libraries, depending on the target platform and execute the fo
 
       .\vcpkg install protobuf nlohmann-json
 
-### NOTE library configuration must match with your program configuration (if you were to link dll)
+### NOTE library configuration must match with your program configuration (if you were to link that dll)
 
 #### 4. Build
 
