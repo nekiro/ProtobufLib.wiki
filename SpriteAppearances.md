@@ -1,8 +1,8 @@
 First you need to initialize sprite appearances library:
 ```cpp
-#include "spriteappearances.h"
+#include <protobuf/spriteAppearances.h>
 
-SpriteAppearances library = SpriteAppearances();
+nekiro_protobuf::SpriteAppearances library{};
 try {
     library.loadSpriteSheets("1285", false);
 } catch (std::exception& e) {
