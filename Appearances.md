@@ -1,9 +1,8 @@
 First you need to initialize appearances library:
-Appearances appearances = Appearances("appearances.dat")
 ```cpp
-#include "appearances.h"
+#include <protobuf/appearances.h>
 
-Appearances library = Appearances("appearances.dat");
+nekiro_protobuf::Appearances library{"appearances.dat"};
 try {
     library.parseAppearancesFromFile("1285");
 } catch (std::exception& e) {
