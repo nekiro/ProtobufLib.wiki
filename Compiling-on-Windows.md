@@ -16,24 +16,12 @@ then you can safely proceed with configuring vcpkg (may require administrator el
 git clone https://github.com/Microsoft/vcpkg && cd vcpkg && .\bootstrap-vcpkg.bat && .\vcpkg integrate install
 ```
 
-#### 3. Install libraries
-
-Choose one set of libraries, depending on the target platform and execute the following in _Git Bash_ or _Powershell_:
-
-* For 64-bit (x64) build:
-
-      .\vcpkg install --triplet x64-windows protobuf nlohmann-json
-
-* For 32-bit (Win32) build:
-
-      .\vcpkg install protobuf nlohmann-json
-
-### NOTE library configuration must match with your program configuration (if you were to link that dll)
-
-#### 4. Build
+#### 3. Build
 
 1. **Open `ProtobufLib.vcxproj`**. This should launch Visual Studio.
 
-1. Choose build configuration from the drop downs (Debug or Release and Win32 or x64). For best performance choose Release & x64.
+2. Choose build configuration from the drop downs (Debug or Release and Win32 or x64). For best performance choose Release & x64.
 
-1. To start compiling **press F7**.
+3. To start compiling **press F7**.
+
+### NOTE library configuration must match with your program configuration (if you were to link that library in destination project)
